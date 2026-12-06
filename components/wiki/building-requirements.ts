@@ -75,7 +75,7 @@ const REQUIREMENTS: Record<BuildingRequirementKey, BuildingRequirement[]> = {
         item("bell", "Bell", 1),
     ],
     vindhamn: [
-        item("chain", "Chain", 8),
+        item("iron_chain", "Iron Chain", 8),
         item("lightning_rod", "Lightning Rod (alla oxidationsgrader)", 16),
         item("campfire", "Campfire", 4),
         item("lodestone", "Lodestone", 1),

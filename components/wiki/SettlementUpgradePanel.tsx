@@ -7,12 +7,13 @@ import {
 } from "./settlement-upgrades";
 
 import styles from "./SettlementUpgradePanel.module.css";
+import { getEngineUpgradeRequirements } from "@/lib/wiki/engine-upgrade-requirements";
 
 type SettlementUpgradePanelProps = {
     upgradeKey: SettlementUpgradeKey;
 };
 
-export default function SettlementUpgradePanel({
+export default async function SettlementUpgradePanel({
     upgradeKey,
 }: SettlementUpgradePanelProps) {
     const upgrade = getSettlementUpgrade(upgradeKey);
@@ -21,7 +22,16 @@ export default function SettlementUpgradePanel({
         return null;
     }
 
-    const hasMaterials = upgrade.upgradeCost.materials.length > 0;
+    const engine = (await getEngineUpgradeRequirements())?.get(upgrade.currentLevel.level);
+    const fallback = upgrade.upgradeCost.materials;
+    const materials = engine ? engine.materials.map((row, i) => {
+        const id = row.material.toLowerCase().replaceAll("_", "-");
+        const old = fallback.find(item => item.id.replace(/-\d+$/, "") === id);
+        const name = row.material.toLowerCase().split("_").map(word => word[0].toUpperCase() + word.slice(1)).join(" ");
+        return { id: `${id}-${i}`, name: row.kind === "EGG" ? "Egg (alla färger)" : row.kind === "EXACT" ? name : `${name}${row.variant ? ` (${row.variant})` : ""}${row.distinctVariants > 1 ? `, ${row.distinctVariants} olika varianter` : ""}`, amount: row.amount, icon: old?.icon ?? "◆", texture: old?.texture };
+    }) : fallback;
+    const coins = engine ? `${engine.coins.toLocaleString("sv-SE")} Coins` : upgrade.upgradeCost.coins;
+    const hasMaterials = materials.length > 0;
     const unlockedBonus = getSettlementLevelBonus(upgrade.nextLevel.level);
 
     return (
@@ -65,17 +75,18 @@ export default function SettlementUpgradePanel({
                     <div className={styles.upgradeCost}>
                         <div className={styles.coinCost}>
                             <span className={styles.costType}>Coins</span>
-                            <strong>{upgrade.upgradeCost.coins}</strong>
+                            <strong>{coins}</strong>
                         </div>
 
                         {hasMaterials && (
                             <div className={styles.materialCost}>
                                 <div className={styles.materialHeader}>
-                                    <span>Items</span>
+                                    <span>Items, {materials.length} olika krav</span>
+                                    <small>{engine ? "Krav från Engine" : "Reservlista, Engine kunde inte nås"}</small>
                                 </div>
 
                                 <div className={styles.materialGrid}>
-                                    {upgrade.upgradeCost.materials.map((material) => (
+                                    {materials.map((material) => (
                                         <div
                                             className={styles.materialItem}
                                             key={material.id}

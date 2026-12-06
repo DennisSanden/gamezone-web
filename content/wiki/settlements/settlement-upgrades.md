@@ -75,7 +75,7 @@ Viktiga upplåsningar kommer på nivå 10 (Elytra), 12 (två extra Lords), 20 (X
 
 ## Uppgraderingskrav per nivå
 
-Korten nedan visar Coins och material per uppgradering. Om en kostnad har justerats på liveservern har spelets `/settlement upgrade` alltid företräde.
+Korten nedan hämtar Coins och samtliga materialkrav från GameZone Engine. Om API:t inte kan nås visas en tydligt markerad reservlista från senaste kodversionen. Spelets `/settlement upgrade` har alltid företräde.
 
 ## Nivå 2, Läger
 

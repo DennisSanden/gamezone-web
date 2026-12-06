@@ -7,3 +7,6 @@ updatedAt: "2026-10-21"
 ---
 
 Se den uppdaterade [huvudguiden för settlementnivåer](/wiki/settlements/settlement-upgrades).
+
+
+Materialkorten hämtar kraven från GameZone Engine och visar en markerad reservlista om API:t är otillgängligt.

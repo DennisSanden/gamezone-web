@@ -9,6 +9,8 @@ import {
 } from "@/lib/wiki/wiki-content";
 import styles from "./page.module.css";
 
+export const revalidate = 60;
+
 type WikiArticlePageProps = {
     params: Promise<{
         category: string;
