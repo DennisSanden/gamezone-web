@@ -3,7 +3,7 @@ title: "Kommandon"
 description: "De viktigaste spelar-, settlement-, företags- och territoriekommandona."
 category: "Kommandon"
 order: 1
-updatedAt: "2026-09-21"
+updatedAt: "2026-12-08"
 infoboxTitle: "Kommandon"
 infobox:
   huvudmeny: "/gz menu"
@@ -105,13 +105,19 @@ Kan användas på natten för att rösta om att hoppa fram till dag. Det krävs 
 /settlement leave
 /settlement kick <spelare>
 /settlement lord <spelare>
+/settlement promote <spelare>
+/settlement demote <spelare>
+/settlement setrole <spelare> <roll>
+/settlement permissions
 /settlement transfer <spelare>
 /settlement rename <nytt namn>
 /settlement tax <procent>
 /settlement setspawn
 ```
 
-`/settlement lord <spelare>` utser en medlem till Lord. Ett settlement kan ha **maximalt två Lords samtidigt**, utöver settlementets King.
+`/settlement lord <spelare>` utser en medlem till Lord. Ett settlement kan ha **maximalt två Lords samtidigt**, eller fyra från nivå 12, utöver settlementets King.
+
+Rollerna i fallande rang är King, Lord, Knight, Citizen och Peasant. `promote` och `demote` ändrar rollen ett steg. `setrole` tilldelar en specifik underordnad roll. King använder `/settlement permissions` för att konfigurera de övriga rollernas rättigheter. Läs [Titlar och ledarskap](/wiki/settlements/titlar-och-ledarskap).
 
 `/settlement transfer <spelare>` överför King-rollen till en av settlementets Lords.
 
@@ -123,7 +129,7 @@ Kan användas på natten för att rösta om att hoppa fram till dag. Det krävs 
 /settlement assign <spelare>
 ```
 
-King och Lord kan markera två hörn inom settlementets territorium och tilldela området till en invånare. Den tilldelade invånaren får ensamrätt att bygga, riva och hantera kistor inom plotten.
+King och medlemmar med rätt plotbehörighet kan markera två hörn inom settlementets territorium och tilldela området till en invånare. Den tilldelade invånaren får ensamrätt att bygga, riva och hantera kistor inom plotten.
 
 Läs hela guiden på sidan [Invånarplots](/wiki/settlements/invanarplots).
 
@@ -145,7 +151,7 @@ Läs hela guiden på sidan [Invånarplots](/wiki/settlements/invanarplots).
 
 Alla settlements börjar som diktatur. King kan ändra till demokrati, där aktiva invånare kan starta King-val. Ett val pågår i 24 timmar och följs av 7 dagars cooldown.
 
-Policies hanteras normalt från settlementets menyer. King kan ändra dem och kan delegera policybehörighet till en Lord via **Government-menyn**. Commands ovan finns kvar som fallback. Fler policyplatser låses upp vid settlement level 5 och 15.
+Policies hanteras normalt från settlementets menyer. King kan ändra dem och kan delegera policybehörighet till andra roller via `/settlement permissions`. Commands ovan finns kvar som fallback. Fler policyplatser låses upp vid settlement level 5 och 15.
 
 Bland policies finns bland annat Open Borders, Supplier, Banking Management och **Item Maniac**. Connected Realm finns inte längre.
 
@@ -217,9 +223,9 @@ Läs hela guiden på sidan [Settlement spawn](/wiki/settlements/settlement-spawn
 
 `/settlement deposit <belopp>` sätter in Coins från ditt eget saldo i stadskassan. Alla aktiva settlementmedlemmar kan använda kommandot.
 
-`/settlement withdraw <belopp>` tar ut Coins från stadskassan till Kings eget saldo. Endast King eller en Lord med rätt treasury-behörighet kan använda kommandot. Standardavgiften är **7,5 procent**, eller **2,5 procent** om settlementet har aktiv Myntförvaring.
+`/settlement withdraw <belopp>` tar ut Coins från stadskassan till den egna spelarens saldo. Endast King eller en medlem med rätt treasury-behörighet kan använda kommandot. Standardavgiften är **7,5 procent**, eller **2,5 procent** om settlementet har aktiv Myntförvaring.
 
-`/settlement send <spelare> <belopp>` skickar Coins från stadskassan till en aktiv invånare i samma settlement. Endast King eller en Lord med rätt treasury-behörighet kan använda kommandot. Samma treasuryavgift används, **7,5 procent** som standard eller **2,5 procent** med aktiv Myntförvaring.
+`/settlement send <spelare> <belopp>` skickar Coins från stadskassan till en aktiv invånare i samma settlement. Endast King eller en medlem med rätt treasury-behörighet kan använda kommandot. Samma treasuryavgift används, **7,5 procent** som standard eller **2,5 procent** med aktiv Myntförvaring.
 
 Läs hela guiden på sidan [Stadskassan och stadsskatt](/wiki/economy/stadskassan).
 
@@ -250,7 +256,7 @@ Läs hela guiden på sidan [Stadskassan och stadsskatt](/wiki/economy/stadskassa
 /building relocate cancel <byggnad>
 ```
 
-King och Lord använder byggkommandona för att placera, kontrollera, färdigställa, reparera och flytta settlementets fysiska byggnader. Läs hela guiden på sidan [Fysiska byggnader](/wiki/buildings/fysiska-byggnader).
+King och medlemmar med rätt byggbehörighet använder byggkommandona för att placera, kontrollera, färdigställa, reparera och flytta settlementets fysiska byggnader. Läs hela guiden på sidan [Fysiska byggnader](/wiki/buildings/fysiska-byggnader).
 
 ## Företag
 
@@ -353,3 +359,13 @@ Admin kan hantera särskilda lootkistor med `/nyckel lock`, `/nyckel unlock`, `/
 ## BlueMap
 
 `/map` visar serverns karta: [map.gamezonemc.se](https://map.gamezonemc.se).
+
+## PvP-zonen
+
+```text
+/pvp stats
+/pvp kills
+/pvp deaths
+```
+
+Visar din egen zonstatistik och topplistor för kills respektive deaths. Zonen har öppen PvP och all vistelse sker på egen risk. Läs [PvP-zonen](/wiki/events/pvp-zonen) och [serverreglerna](/regler#pvp).

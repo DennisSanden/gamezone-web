@@ -3,7 +3,7 @@ title: "Dueller"
 description: "Utmana andra spelare i 1 mot 1-dueller och spela om Coins."
 category: "Events"
 order: 2
-updatedAt: "2026-09-29"
+updatedAt: "2026-12-08"
 infoboxTitle: "Dueller"
 infobox:
   utmana: "/duel <spelare>"
@@ -28,3 +28,7 @@ Exempel: har förloraren 1 000 000 Coins får vinnaren **50 000 Coins**.
 ## Lämna arenan
 
 Att lämna den konfigurerade duellarenan under en aktiv duell räknas som en förlust. Vinnaren får då samma 5 procent av förlorarens aktuella Coin-saldo. Systemet returnerar båda spelarna efter att duellen avslutats.
+
+## Skillnaden mot PvP-zonen
+
+I [PvP-zonen](/wiki/events/pvp-zonen) krävs ingen accepterad utmaning. Där gäller öppen PvP på egen risk, med vanlig survivaldöd och ordinarie dödsstraff.

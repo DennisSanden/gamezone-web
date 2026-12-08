@@ -3,7 +3,7 @@ title: "Events och spellägen"
 description: "Survival, Hunger Games, Deathmatch, Snöbollskrig och fler event."
 category: "Events"
 order: 1
-updatedAt: "2026-11-23"
+updatedAt: "2026-12-08"
 ---
 
 ## Evenemang på GameZone
@@ -27,6 +27,10 @@ Använd `/event join` när ett event tar emot anmälningar. En match kan ha sär
 | [Snöbollskrig](/wiki/events/snobollskrig) | Snöbolls-FFA, först till 20 kills |
 
 Varje event använder sin egen spelmekanik. Alla speltyper behöver inte finnas i rotationen samtidigt.
+
+## Öppen PvP
+
+[PvP-zonen](/wiki/events/pvp-zonen) är ett separat område med öppen PvP, inte ett tidsbegränsat event. Du går in på egen risk och vanliga dödsstraff gäller.
 
 ## Spelarstart
 

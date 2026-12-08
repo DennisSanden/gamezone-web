@@ -28,14 +28,28 @@
     "aliases": []
   },
   {
-    "key": "member",
-    "title": "Member",
-    "definition": "Den grundläggande medlemsrollen i ett settlement.",
+    "key": "knight",
+    "title": "Knight",
+    "definition": "En settlementroll under Lord med valbara behörigheter men utan ledarskapsbonus.",
     "category": "Government",
     "href": "/wiki/settlements/titlar-och-ledarskap",
-    "aliases": [
-      "Medlem"
-    ]
+    "aliases": []
+  },
+  {
+    "key": "citizen",
+    "title": "Citizen",
+    "definition": "En settlementroll under Knight med valbara behörigheter men utan ledarskapsbonus.",
+    "category": "Government",
+    "href": "/wiki/settlements/titlar-och-ledarskap",
+    "aliases": []
+  },
+  {
+    "key": "peasant",
+    "title": "Peasant",
+    "definition": "Grundrollen för nya settlementinvånare, utan ledarskapsbonus.",
+    "category": "Government",
+    "href": "/wiki/settlements/titlar-och-ledarskap",
+    "aliases": []
   },
   {
     "key": "settlement",

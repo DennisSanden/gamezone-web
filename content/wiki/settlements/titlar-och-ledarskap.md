@@ -1,9 +1,9 @@
 ---
 title: "Titlar och ledarskap"
-description: "King, Lords, titelbonusar och hur invånare befordras inom ett settlement."
+description: "Settlementets fem roller, rollbehörigheter, ledarskapsbonusar och produktionstitlar."
 category: "Settlements"
 order: 3
-updatedAt: "2026-09-14"
+updatedAt: "2026-12-08"
 infoboxTitle: "Titlar"
 relatedArticles:
   - category: "settlements"
@@ -15,22 +15,45 @@ relatedArticles:
     title: "Policies"
     description: "Settlementets valbara bonusar och specialiseringar."
 infobox:
-  ansvariga: "King och 2 Lords, upp till 4 från nivå 12"
+  roller: "King, Lord, Knight, Citizen, Peasant"
+  ledning: "1 King och 2 Lords, upp till 4 från nivå 12"
   högstaTitelbonus: "+50 %"
   betalning: "Stadskassan"
 ---
 
-## King och Lords
+## Settlementets roller
 
-Varje settlement har en **King**. Grundaren blir automatiskt King när settlementet skapas med `/settlement create <namn>`.
+Varje settlement har fem roller, ordnade från högsta till lägsta rang.
 
-King kan utse upp till **två andra spelare till Lord** med:
+| Roll | Funktion | Ledarskapsbonus |
+| --- | --- | --- |
+| King | Settlementets högsta ledare, full behörighet | Ja |
+| Lord | Ledning under King | Ja |
+| Knight | Förtroenderoll med valbara behörigheter | Nej |
+| Citizen | Invånarroll med valbara behörigheter | Nej |
+| Peasant | Grundroll för nya invånare | Nej |
 
-`/settlement lord <spelare>`
+Grundaren blir automatiskt King. Nya invånare börjar som Peasant. Befintliga Members har migrerats till Citizen.
 
-Ett settlement har normalt **1 King och maximalt 2 Lords samtidigt**. På **settlementnivå 12** låses två extra Lord-platser upp, vilket höjer maxgränsen till **4 Lords**. Rådhus ger i stället en extra policyplats.
+Ett settlement har normalt **1 King och maximalt 2 Lords samtidigt**. Från **settlementnivå 12** höjs gränsen till **4 Lords**. Knight, Citizen och Peasant har ingen särskild rollgräns. Rådhus ger i stället en extra policyplats.
 
-King och Lords använder settlementets gemensamma funktioner genom `/gz menu` eller `/settlement menu`. Exakt vad en Lord får göra styrs numera av **individuella Lord-behörigheter**. King kan öppna Government-menyn, klicka på en Lord och slå rättigheter på eller av för exempelvis medlemmar, stadskassa, byggnader, territorium, policies och kontrakt.
+## Rollbehörigheter
+
+King öppnar `/settlement permissions`, väljer Lord, Knight, Citizen eller Peasant i menyn och aktiverar eller avaktiverar önskade behörigheter. Varje settlement har sin egen konfiguration med 24 valbara rättigheter, exempelvis medlemsadministration, produktionstitlar, plots, stadskassa, skatt, byggnader, policies, allianser och rikskontrakt.
+
+King har alltid full behörighet. Knight, Citizen och Peasant börjar utan delegerade administrativa rättigheter. Lord behåller tidigare individuella undantag för varje behörighet tills King ändrar motsvarande rollinställning, som därefter gäller hela rollen.
+
+## Ändra en spelares roll
+
+| Kommando | Funktion |
+| --- | --- |
+| `/settlement promote <spelare>` | Höj rollen ett steg |
+| `/settlement demote <spelare>` | Sänk rollen ett steg |
+| `/settlement setrole <spelare> <roll>` | Välj Lord, Knight, Citizen eller Peasant |
+| `/settlement lord <spelare>` | Utse en Lord, enligt rollgränsen |
+| `/settlement permissions` | Öppna rollbehörigheterna som King |
+
+Den som har rätt att ändra roller får bara ändra underordnade medlemmar i samma settlement till en rang under sin egen. King kan inte tilldelas med dessa kommandon. Se [Government](/wiki/settlements/government) för överföring av kronan.
 
 > [!IMPORTANT]
 > King och Lords får en produktionsbonus som baseras på settlementets nivå. Bonusen gäller bara produktion som redan är berättigad till Coins, alltså resurser inom settlementets valda kategori.
@@ -49,9 +72,9 @@ King och Lords får **+1 % produktionsbonus per settlementnivå**. Bonusen växe
 | 40 | +40 % |
 | 50 | +50 % |
 
-## Befordra invånare
+## Produktionstitlar för invånare
 
-King och Lords kan belöna aktiva invånare genom att ge dem högre titlar. Ju högre titel en spelare har, desto större produktionsbonus får spelaren på godkänd produktion inom settlementets kategori.
+Produktionstitlar är ett separat system från settlementets fem roller. Med rätt behörighet kan man belöna aktiva invånare genom att ge dem högre produktionstitlar. Knight, Citizen och Peasant får ingen ledarskapsbonus, men kan fortfarande omfattas av produktionstitlarnas bonusar. Ju högre titel en spelare har, desto större produktionsbonus får spelaren på godkänd produktion inom settlementets kategori.
 
 Det kostar Coins att befordra en spelare. Titelnivå 2 kostar **100 000 Coins**, nivå 3 kostar **500 000 Coins**, nivå 4 kostar **1 500 000 Coins** och nivå 5 kostar **5 000 000 Coins**. Kostnaden dras från [stadskassan](/wiki/economy/stadskassan), inte från den befordrade spelarens privata saldo.
 

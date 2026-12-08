@@ -3,7 +3,7 @@ title: "Skapa ett settlement"
 description: "Grunda ett nytt samhälle, välj kategori och börja utveckla en egen plats i GameZone-världen."
 category: "Settlements"
 order: 1
-updatedAt: "2026-09-15"
+updatedAt: "2026-12-08"
 infoboxTitle: "Skapa settlement"
 infobox:
   kommando: "/settlement create <namn>"
@@ -83,6 +83,6 @@ Köpet betalas med Coins från stadskassan.
 
 ### Ändra namn eller kategori
 
-King kan byta settlementets namn med `/settlement rename <nytt namn>`. King eller Lord kan byta produktionskategori via `/gz menu`.
+King eller en medlem med rätt namnbytesbehörighet kan byta settlementets namn med `/settlement rename <nytt namn>`. King eller en medlem med rätt kategoribehörighet kan byta produktionskategori via `/gz menu`.
 
 Båda ändringarna kostar **50 000 Coins** från stadskassan. Läs hela guiden på sidan [Ändra namn och kategori](/wiki/settlements/andra-namn-och-kategori).

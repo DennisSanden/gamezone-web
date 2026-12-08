@@ -3,7 +3,7 @@ title: "Ändra namn och kategori"
 description: "Byt settlementets namn eller produktionskategori och se kostnad, behörighet och cooldown."
 category: "Settlements"
 order: 5
-updatedAt: "2026-09-07"
+updatedAt: "2026-12-08"
 infoboxTitle: "Ändra settlement"
 infobox:
   namnbyte: "50 000 Coins"
@@ -13,7 +13,7 @@ infobox:
 
 ## Ändra settlementets namn
 
-En **King** kan ändra settlementets namn genom att skriva:
+King eller en medlem med rätt namnbytesbehörighet kan ändra settlementets namn genom att skriva:
 
 `/settlement rename <nytt namn>`
 
@@ -26,7 +26,7 @@ Namnbytet kostar **50 000 Coins** och betalas från [stadskassan](/wiki/economy/
 
 ## Byta produktionskategori
 
-En **King eller Lord** kan byta settlementets produktionskategori genom att öppna `/gz menu`, välja **Settlement** och därefter **Ändra kategori**.
+King eller en medlem med rätt kategoribehörighet kan byta settlementets produktionskategori genom att öppna `/gz menu`, välja **Settlement** och därefter **Ändra kategori**.
 
 Kategoribytet kostar **50 000 Coins** och betalas från [stadskassan](/wiki/economy/stadskassan).
 

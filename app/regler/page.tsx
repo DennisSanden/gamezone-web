@@ -60,6 +60,10 @@ const quickAnswers = [
         answer: "Nej. Endast manuellt insamlade resurser kan ge GZ Coins.",
     },
     {
+        question: "Får jag attackera andra i PvP-zonen?",
+        answer: "Ja. PvP är öppet när båda spelarna befinner sig i samma PvP-zon. Ingen duell eller överenskommelse krävs. Du går in på egen risk och riskerar både tappade föremål och det vanliga dödsstraffet.",
+    },
+    {
         question: "Får jag döda någon med lava eller en fälla?",
         answer: "Nej, inte utanför ditt eget settlement. Inom ditt eget settlement får du bygga dödliga fällor och försvar, men du får aldrig lura in spelare i dem genom exempelvis guidade turer, byteshandel eller falska erbjudanden. Fällor som låser fast spelare är inte tillåtna.",
     },
@@ -200,14 +204,14 @@ export default function RulesPage() {
                             <span className={styles.kicker}>Spelarsäkerhet</span>
                             <h2>Respektera andra spelare</h2>
                             <p className={styles.bodyText}>
-                                Följ reglerna för respektive event och respektera andra spelare i världen.
+                                Direkt PvP är normalt inte tillåtet utanför särskilda PvP-zoner, accepterade dueller och organiserade event där PvP ingår. Följ respektive spelläges regler.
                             </p>
                         </div>
 
                         <div className={styles.rulePanel}>
                             <article>
                                 <span>Tillåtet</span>
-                                <p>Delta i organiserade event enligt eventets regler.</p>
+                                <p>Delta i organiserade event enligt eventets regler, acceptera dueller eller slåss i en öppen PvP-zon.</p>
                             </article>
                             <article>
                                 <span>Inte tillåtet</span>
@@ -225,6 +229,55 @@ export default function RulesPage() {
                                     byteshandel, falska erbjudanden eller andra oärliga
                                     metoder. Fällor som fångar spelare eller hindrar dem från
                                     att ta sig ut är inte tillåtna.
+                                </p>
+                            </article>
+                        </div>
+                    </PageContainer>
+                </section>
+
+                <section className={`${styles.section} ${styles.worldSection}`} id="pvp">
+                    <PageContainer>
+                        <div className={styles.sectionHeading}>
+                            <span className={styles.kicker}>Öppen PvP</span>
+                            <h2>PvP-zonen. På egen risk.</h2>
+                            <p>
+                                PvP-zonen är ett område där spelare får attackera och döda
+                                varandra utan förvarning eller föregående överenskommelse.
+                                All vistelse här sker på egen risk, även om du bara vill
+                                passera området eller titta på andra spelare.
+                            </p>
+                        </div>
+                        <div className={styles.twoColumnRules}>
+                            <article>
+                                <h3>Fri strid inom zonen</h3>
+                                <p>
+                                    Du får attackera andra spelare när ni båda befinner er i
+                                    samma PvP-zon. Attacker över zonens gräns är inte tillåtna.
+                                    Ingen duell, anmälan eller överenskommelse krävs.
+                                </p>
+                            </article>
+                            <article>
+                                <h3>Du ansvarar för din utrustning</h3>
+                                <p>
+                                    Vanligt dödsstraff på 5 procent av ditt Coin-saldo gäller.
+                                    Andra spelare får plocka upp föremål som tappas vid död.
+                                    En tillåten attack eller förlorad loot är inte i sig ett regelbrott.
+                                </p>
+                            </article>
+                            <article>
+                                <h3>Övriga regler gäller fortfarande</h3>
+                                <p>
+                                    Fusk, exploits, trakasserier, griefing och otillåtna indirekta
+                                    dödsfällor är fortfarande förbjudna. Öppen PvP är inget
+                                    generellt undantag från serverns övriga regler.
+                                </p>
+                            </article>
+                            <article>
+                                <h3>Du får en varning i spelet</h3>
+                                <p>
+                                    När du går in visas: Du går in i PVP-Zonen. All vistelse här
+                                    sker på egen risk. Läs mer om statistik och zonens funktioner
+                                    i <Link href="/wiki/events/pvp-zonen">wikin om PvP-zonen</Link>.
                                 </p>
                             </article>
                         </div>

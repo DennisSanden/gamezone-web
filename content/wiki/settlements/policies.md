@@ -3,7 +3,7 @@ title: "Policies"
 description: "Se vilka policies din stad kan välja och hur många som får vara aktiva."
 category: "Settlements"
 order: 5
-updatedAt: "2026-10-21"
+updatedAt: "2026-12-08"
 infobox:
   platser: "1 på nivå 1, 2 på nivå 5, 3 på nivå 15"
   rådhus: "+1 policyplats"
@@ -12,7 +12,7 @@ infobox:
 
 ## Aktiva policies
 
-Settlementets King hanterar policies via Government-menyn. En policyplats får cooldown när en policy aktiveras. **Rådhus ger en extra aktiv policyplats.**
+King och roller med rätt policybehörighet kan hantera policies. King ändrar rollbehörigheten via `/settlement permissions`. En policyplats får cooldown när en policy aktiveras. **Rådhus ger en extra aktiv policyplats.**
 
 
 | Settlementnivå | Policyplatser utan Rådhus | Med Rådhus |

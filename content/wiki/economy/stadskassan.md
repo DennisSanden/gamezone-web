@@ -3,13 +3,13 @@ title: "Stadskassan och stadsskatt"
 description: "Så fungerar settlementets gemensamma Coins, stadsskatt, skatteöversikt, insättningar, uttag och utbetalningar."
 category: "Ekonomi"
 order: 3
-updatedAt: "2026-08-20"
+updatedAt: "2026-12-08"
 infoboxTitle: "Stadskassan"
 infobox:
   standardSkatt: "25 %"
   minstaSkatt: "0 %"
   högstaSkatt: "100 %"
-  bestämsAv: "King"
+  bestämsAv: "King eller behörig medlem"
   transaktionsavgift: "7,5 %, eller 2,5 % med Myntförvaring"
 ---
 
@@ -66,9 +66,9 @@ Exempel, `/settlement deposit 50000` utan Myntförvaring:
 
 Med en aktiv [Myntförvaring](/wiki/buildings/myntforvaring) sjunker avgiften till **2,5 procent**. Samma insättning kostar då 1 250 Coins i avgift.
 
-## Ta ut Coins till King
+## Ta ut Coins till eget saldo
 
-Endast settlementets King kan ta ut Coins från stadskassan till sitt eget saldo:
+King eller en medlem med uttagsbehörighet kan ta ut Coins från stadskassan till sitt eget saldo:
 
 `/settlement withdraw <belopp>`
 
@@ -76,14 +76,14 @@ Standardavgiften är **7,5 procent** och tas från stadskassan utöver uttaget.
 
 Ett uttag på 50 000 Coins kostar därför totalt 53 750 Coins:
 
-- 50 000 Coins går till King
+- 50 000 Coins går till den som gör uttaget
 - 3 750 Coins går i transaktionsavgift
 
 Med aktiv Myntförvaring blir avgiften **2,5 procent**, alltså 1 250 Coins på ett uttag på 50 000.
 
 ## Skicka Coins till en invånare
 
-King kan skicka Coins från stadskassan direkt till en aktiv invånare i samma settlement:
+King eller en medlem med utbetalningsbehörighet kan skicka Coins från stadskassan direkt till en aktiv invånare i samma settlement:
 
 `/settlement send <spelare> <belopp>`
 
@@ -95,7 +95,7 @@ Mottagaren behöver inte vara online, men måste vara registrerad som aktiv inv�
 
 När en spelare är medlem i ett settlement och tjänar Coins genom godkänd kategoriproduktion går en andel direkt till stadskassan.
 
-Standardnivån är **25 procent**. Settlementets King kan ändra stadsskatten mellan **0 och 100 procent** med:
+Standardnivån är **25 procent**. King eller en medlem med skattebehörighet kan ändra stadsskatten mellan **0 och 100 procent** med:
 
 `/settlement tax <procent>`
 

@@ -1,12 +1,12 @@
 ---
 title: "Invånarplots"
-description: "Så delar King och Lord ut privata byggområden till invånare inne i settlementets skyddade territorium."
+description: "Så delar behöriga settlementmedlemmar ut privata byggområden till invånare inne i settlementets skyddade territorium."
 category: "Settlements"
 order: 8
-updatedAt: "2026-08-14"
+updatedAt: "2026-12-08"
 infoboxTitle: "Invånarplots"
 infobox:
-  skapasAv: "King eller Lord"
+  skapasAv: "King eller medlem med rätt behörighet"
   tilldelasTill: "Invånare i samma settlement"
   skydd: "Endast tilldelad invånare"
   höjd: "Hela världshöjden"
@@ -25,16 +25,16 @@ relatedArticles:
 
 En invånarplot är ett **privat område inne i settlementets eget skyddade territorium**. Den fungerar som ett extra skyddslager ovanpå settlementets vanliga Grief Protection.
 
-King eller Lord markerar området och tilldelar det till en invånare. Därefter är det den invånaren som har ensamrätt att bygga, riva och hantera kistor inom området.
+En behörig medlem markerar området och tilldelar det till en invånare. Därefter är det den invånaren som har ensamrätt att bygga, riva och hantera kistor inom området.
 
 Det gör det möjligt att dela upp en stad i privata bostäder och tomter utan att ge alla settlementmedlemmar tillgång till varandras byggnader och förvaring.
 
 > [!IMPORTANT]
-> Även King och Lord omfattas av plottskyddet efter att området har tilldelats. Plotten är den tilldelade invånarens privata område.
+> Plotten är den tilldelade invånarens privata område. King och roller med behörigheten att bygga och interagera på andras plots kan dock kringgå plottskyddet.
 
 ## Skapa en plot
 
-Endast settlementets **King och Lords** kan skapa invånarplots.
+King och roller med rätt behörighet kan skapa invånarplots. Att tilldela eller återta en plot kräver motsvarande tilldelningsbehörighet.
 
 Ställ dig vid det första hörnet och använd:
 

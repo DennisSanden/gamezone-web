@@ -1,9 +1,9 @@
 ---
 title: "Government"
-description: "Diktatur, demokrati, King-val och omröstningar om settlementets statsskick."
+description: "Diktatur, demokrati, King-val, rollhierarki och behörigheter."
 category: "Settlements"
 order: 4
-updatedAt: "2026-09-14"
+updatedAt: "2026-12-08"
 infoboxTitle: "Government"
 infobox:
   standard: "Diktatur"
@@ -94,21 +94,23 @@ Efter en avslutad omröstning finns **24 timmars cooldown** innan en ny omröstn
 Visar settlementets nuvarande statsskick, aktiva policies, antal tillgängliga policyplatser och eventuell pågående omröstning.
 
 
-## Government-menyn för King och Lords
+## Government och rollbehörigheter
 
-King och Lords har nu en särskild **Government**-vy i `/gz menu` → **Settlements**. Menyn visar settlementets King, aktuella Lords och den egna rollen.
+Settlementets hierarki är **King, Lord, Knight, Citizen och Peasant**. King har full behörighet och bestämmer vilka administrativa rättigheter de fyra övriga rollerna ska ha.
 
-För **King** fungerar menyn dessutom som kontrollpanel för Lord-behörigheter. Klicka på en Lord för att slå enskilda rättigheter på eller av. Behörigheterna omfattar bland annat medlemsansökningar, kick och befordran, produktionstitlar, plots och territorium, stadskassan, skatt, settlementuppgradering, kategori, byggnader, policies, kistor och rikskontrakt.
+Använd `/settlement permissions` som King. Välj en roll i menyn och klicka på respektive behörighet för att ändra den. Inställningarna gäller det egna settlementet, inte andra settlements.
 
-Det betyder att en Lord inte längre behöver behandlas som en generell "nästan-King". King kan delegera exakt de delar av settlementet som den Lorden ska få sköta.
+De 24 valbara rättigheterna omfattar bland annat medlemsansökningar, uteslutning, ändring av underordnade roller, produktionstitlar, plots, territorium, stadskassa, skatt, settlementuppgradering, kategori, namn, spawn, byggnader, policies, allianser, kistor och rikskontrakt. De lägre rollerna börjar utan delegerade administrativa rättigheter. För Lord gäller tidigare individuella undantag tills motsvarande rollinställning ändras.
+
+Endast King och Lord får den nivåbaserade ledarskapsbonusen. Läs [Titlar och ledarskap](/wiki/settlements/titlar-och-ledarskap) för hela hierarkin och rollkommandona.
 
 Government-menyn visar också King-transfer. En ny King måste vara Lord, och när kronan överförs blir den tidigare King själv Lord. I GUI:t visas även administrationsavgiften på **100 000 Coins**.
 
 > [!IMPORTANT]
-> Vissa beslut är fortfarande reserverade för King, bland annat att dela ut Lord-behörigheter och andra beslut som bara en King får fatta.
+> Vissa beslut är fortfarande reserverade för King, bland annat att ändra rollbehörigheter och andra beslut som bara en King får fatta.
 
 ## Policies påverkas inte av statsskicket
 
 Både diktaturer och demokratier kan använda [Policies](/wiki/settlements/policies).
 
-King kan alltid hantera policies och kan även delegera den behörigheten till en Lord genom Government-menyn.
+King kan alltid hantera policies och kan även delegera den behörigheten till andra roller genom `/settlement permissions`.
