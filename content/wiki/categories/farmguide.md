@@ -19,6 +19,6 @@ Här ser du vanliga farms, vilka **viktiga items** de producerar och vilka av Ga
 
 ## Industriell användning av dina farms
 
-Grödor från automatiserade farms kan fyllas i registrerade komposter med hoppers. Kolkraftverk kan matas med kol eller kolblock via en hopper från sidan. Vanlig automatiserad resursinsamling ger fortfarande inte produktions-Coins, men anläggningarna har egna ersättningar och begränsningar.
+Godkända grödor och frön från automatiserade farms kan fyllas i registrerade komposter med hoppers. Varje kompost förbrukar högst 864 items per timme och ger högst 120 000 Coins. Se [Jordbruk](/wiki/categories/jordbruk) för råvarupriser. Kolkraftverk kan matas med kol eller kolblock via en hopper från sidan. Vanlig automatiserad resursinsamling ger fortfarande inte produktions-Coins, men anläggningarna har egna ersättningar och begränsningar.
 
 Se [Industriproduktion](/wiki/categories/industriproduktion) för registrering, råvarupriser, timtak och onlinekrav.

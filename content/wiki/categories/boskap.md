@@ -1,6 +1,6 @@
 ---
 title: "Boskap"
-description: "Djurhållning, avel, djurgränser och djurhållningsbidrag på 1 500 Coins per matat djur."
+description: "Djurhållning, avel, djurgränser och djurhållningsbidrag på 1 500 Coins per godkänd matning."
 category: "Produktionskategorier"
 order: 3
 updatedAt: "2026-12-10"
@@ -12,7 +12,7 @@ infobox:
   hastbonus: "+7,5% på hästar"
   uppvaxt: "4× snabbare"
   breeding: "Ger produktionsbelöning"
-  boskapsbidrag: "1 500 Coins per djur och timme"
+  boskapsbidrag: "1 500 Coins per matning"
   maxBidrag: "720 000 Coins/timme"
 ---
 
@@ -23,7 +23,7 @@ Boskap handlar om att föda upp och ta hand om djur. Exempel på resurser är be
 > [!IMPORTANT]
 > Resurser från djur ger bara Coins om settlementet valde Boskap när det skapades med `/settlement create <namn>`. Automatiserad insamling ger inga Coins.
 
-**Nytt:** Matade vuxna djur ger nu 1 500 Coins per timme till stadskassan. Läs [Djurhållningsbidrag](#djurhallningsbidrag) längre ned.
+Varje godkänd matning av vuxna djur ger 1 500 Coins till stadskassan vid nästa heltimme. Läs [Djurhållningsbidrag](#djurhallningsbidrag) längre ned.
 
 ## Breeding och uppväxt
 
@@ -99,7 +99,7 @@ För att skydda serverns prestanda finns ett tak för hur många djur och vissa 
 | Rabbit | 40 | 80 |
 | Goat | 40 | 80 |
 
-Tabellen visar Engines standardinställningar för entitetsgränser. Boskapsbidraget har ett eget tak på 80 per bidragsberättigad djurgrupp, oberoende av eventuella ändringar av entitetsgränserna.
+Tabellen visar Engines standardinställningar för entitetsgränser. Boskapsbidraget har ett eget tak på 80 godkända matningar per bidragsberättigad djurgrupp och timme, oberoende av hur många djur som finns.
 
 > [!TIP]
 > Gränserna för breeding och äggkläckning räknas settlementbrett inom claimat territorium. RoseStackers logiska stackstorlek räknas också in.
@@ -110,20 +110,21 @@ Att döda getter kan ge produktionsbelöning för spelare i Boskap.
 
 ## Djurhållningsbidrag
 
-Att ta hand om levande boskap ger nu **1 500 Coins per matat vuxet djur och timme**. Bidraget betalas direkt till settlementets stadskassa vid nästa heltimme, inte till ditt personliga konto.
+Att ta hand om levande boskap ger **1 500 Coins per godkänd matning av ett vuxet djur**. Bidraget betalas direkt till settlementets stadskassa vid nästa heltimme, inte till ditt personliga konto.
 
 ### Så utfodrar du
 
 1. Du behöver tillhöra ett boskapssettlement med aktiv stadskassa och vara i Survival.
-2. Håll rätt foder i huvudhanden.
-3. Använd **Shift + högerklick** på ett vuxet djur inom ditt settlements territorium. Det förbrukar foder utan att starta vanlig avel.
-4. Öppna `/produktion` för att se hur många djur som registrerats och det beräknade bidraget.
+2. Håll rätt foder i handen.
+3. **Högerklicka som vanligt** på ett vuxet djur inom ditt settlements territorium. Matningen måste lyckas och följer Minecrafts vanliga avelsregler.
+4. När djuret kan matas igen kan nästa lyckade matning ge ett nytt bidrag.
+5. Öppna `/produktion` för att se antalet godkända matningar och beräknat bidrag.
 
-Vanlig lyckad manuell utfodring vid avel kan också räknas. Shift + högerklick är det rekommenderade sättet för själva bidraget, särskilt vid stackade djur. En stack kan matas med flera foderenheter i samma interaktion, men varje bidragsberättigat djur kräver en foderenhet.
+Ingen särskild matningsfunktion eller tangentkombination behövs. Minecrafts och RoseStackers normala väntetider gäller. Vid stackade djur räknas verifierad foderförbrukning, och flera medlemmar kan hjälpas åt att mata samma stack.
 
 ### Godkända djur och foder
 
-| Djurgrupp | Godkänt foder | Max bidragsdjur/timme | Max Coins/timme |
+| Djurgrupp | Godkänt foder | Max matningar/timme | Max Coins/timme |
 |---|---|---:|---:|
 | Kor och Mooshrooms tillsammans | Vete | 80 | 120 000 |
 | Får | Vete | 80 | 120 000 |
@@ -137,7 +138,7 @@ Hästar, bin och övriga djur ingår inte i djurhållningsbidraget.
 
 ### Räkneexempel
 
-| Matade djur per timme | Coins/timme | 4 utbetalningar | 8 utbetalningar | 24 utbetalningar |
+| Godkända matningar per timme | Coins/timme | 4 utbetalningar | 8 utbetalningar | 24 utbetalningar |
 |---:|---:|---:|---:|---:|
 | 1 | 1 500 | 6 000 | 12 000 | 36 000 |
 | 40 | 60 000 | 240 000 | 480 000 | 1 440 000 |
@@ -145,15 +146,15 @@ Hästar, bin och övriga djur ingår inte i djurhållningsbidraget.
 | 240 | 360 000 | 1 440 000 | 2 880 000 | 8 640 000 |
 | 480 | 720 000 | 2 880 000 | 5 760 000 | 17 280 000 |
 
-Exemplen förutsätter att motsvarande antal djur utfodras inför varje utbetalning och att alla villkor är uppfyllda. Djuren behöver matas på nytt varje timme.
+Exemplen förutsätter motsvarande antal godkända matningar inför varje utbetalning och att alla villkor är uppfyllda. Samma djur kan bidra flera gånger när det kan matas igen. Max 80 matningar per djurgrupp och 480 totalt per settlement och timme. Till exempel kan 20 kor som matas fyra gånger vardera ge 120 000 Coins, om alla matningar lyckas.
 
 ### Regler för utbetalning
 
 - Djuren ska vara vuxna, vid liv och inom rätt settlement när bidraget beräknas.
 - Den som matade djuren måste vara online och fortfarande tillhöra boskapssettlementet vid utbetalningen.
-- Samma djur får inte räknas flera gånger i samma timomgång. Stackade djur räknas utifrån faktiskt registrerat foder och kvarvarande stackstorlek.
+- Samma djur kan bidra igen efter en lyckad ny matning enligt spelets normala regler. Misslyckade matningsförsök och upprepade klick utan foderförbrukning ger inget bidrag. Stackade djur räknas utifrån verifierad matning. Varje spelares bidrag registreras separat.
 - Inget bidrag för oladdade djur, och ingen retroaktiv ersättning efter en omstart. Utfodringsregistreringar sparas inte mellan serveromstarter.
-- Vid positiv utbetalning visas en samlad actionbar, exempelvis `Boskapsbidrag för matade djur - 120 000 coins`. Ingen särskild bidragsnotis visas vid varje utfodring.
+- Vid positiv utbetalning visas en samlad actionbar. Ett chattmeddelande bekräftar insättningen när den har bokförts i stadskassan. Ingen särskild bidragsnotis visas vid varje utfodring.
 
 > [!TIP]
 > Djurhållningsbidraget är ett komplement till vanlig boskapsproduktion. Det ger inga extra Engine-XP eller GameZone-nycklar och använder fasta belopp utan vanliga produktionsmultiplikatorer.

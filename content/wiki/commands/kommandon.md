@@ -391,4 +391,4 @@ Visar din egen zonstatistik och topplistor för kills respektive deaths. Zonen h
 
 `/produktion` öppnar produktionsmenyn för ditt settlement. Titta på en kista eller dubbelkista och använd `/compost` för att registrera en kompost, eller på en vanlig släckt ugn och använd `/kolkraft` för ett kolkraftverk. Behörig settlementledning kan även avregistrera blocket med `remove`. Underkommandona `list`, `info`, `stats` och `locate` öppnar samma produktionsöversikt.
 
-Boskapsbidrag registreras med Shift + högerklick med godkänt foder på vuxna djur. Fiskebonusar utlöses vid giltiga manuella fångster. Läs [Industriproduktion](/wiki/categories/industriproduktion) för samtliga regler.
+Boskapsbidrag registreras genom vanlig lyckad matning med godkänt foder på vuxna djur. När djuret kan matas igen kan nästa matning ge ett nytt bidrag. Fiskebonusar utlöses vid giltiga manuella fångster. Läs [Industriproduktion](/wiki/categories/industriproduktion) för samtliga regler.

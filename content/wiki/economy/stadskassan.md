@@ -115,6 +115,6 @@ Detta är inte samma sak som [Server TAX på företagshandel](/wiki/economy/serv
 
 Djurhållningsbidrag, komposter, kolkraftverk och fiskebonusar betalas i sin helhet till stadskassan. Det är en separat inkomstkälla, inte stadsskatt som dras från en spelares personliga produktionsbelöning.
 
-De tre timbaserade systemen delar ett tak på **1 000 000 Coins per settlement och timme**. Fiskebonusar betalas direkt vid giltig bonusfångst och omfattas inte av timtaket. Ni behöver en aktiv stadskassa och kan följa den nya produktionen genom `/produktion`.
+De tre timbaserade systemen delar ett tak på **1 000 000 Coins per settlement och timme**. Fiskebonusar betalas direkt vid giltig bonusfångst och omfattas inte av timtaket. Ni behöver en aktiv stadskassa och kan följa produktionen genom `/produktion`. Passiva industriinkomster bekräftas i chatten när insättningen har bokförts.
 
 Läs [Industriproduktion](/wiki/categories/industriproduktion) för belopp, onlinekrav och hur ni kommer igång.

@@ -38,18 +38,18 @@ Industriproduktion gör det möjligt att bygga upp ett settlements ekonomi genom
 
 | Kategori | Inkomstkälla | Ersättning | Utbetalning |
 |---|---|---|---|
-| [Boskap](/wiki/categories/boskap) | Utfodrade vuxna djur | 1 500 Coins per djur | Heltimme |
+| [Boskap](/wiki/categories/boskap) | Godkända matningar av vuxna djur | 1 500 Coins per matning | Heltimme |
 | [Jordbruk](/wiki/categories/jordbruk) | Registrerade kompostkistor | Upp till 120 000 per kista | Heltimme |
 | [Gruvdrift](/wiki/categories/gruvdrift) | Registrerade kolkraftverk | Upp till 119 232 per ugn | Heltimme |
 | [Fiske](/wiki/categories/fiske) | Giltiga bonusfångster | 2 500 till 100 000 per bonus | Direkt |
 
 ### Boskap: mata djuren
 
-Håll rätt foder i huvudhanden och använd Shift + högerklick på vuxna djur i ditt settlement. Varje registrerat och berättigat djur ger 1 500 Coins vid nästa heltimme. Det finns sex bidragsgrupper med högst 80 djur i varje, totalt 480. Kor och Mooshrooms delar en grupp. Läs [Boskap](/wiki/categories/boskap) för fodertabellen och regler för stackade djur.
+Mata vuxna djur i ditt settlement med vanligt högerklick och rätt foder. Varje godkänd matning ger 1 500 Coins vid nästa heltimme. När djuret kan matas igen enligt Minecrafts eller RoseStackers normala regler kan det ge ett nytt bidrag. Det finns sex bidragsgrupper med högst 80 godkända matningar per grupp och timme, totalt 480. Kor och Mooshrooms delar en grupp. Läs [Boskap](/wiki/categories/boskap) för fodertabellen och regler för stackade djur.
 
 ### Jordbruk: bygg komposter
 
-Titta på en vanlig kista eller dubbelkista och använd `/compost`. Fyll den med godkända grödor. En kompost förbrukar upp till 1 728 items och ger högst 120 000 Coins per timme. Ni kan registrera tre komposter. Läs [Jordbruk](/wiki/categories/jordbruk) för hela prislistan.
+Titta på en vanlig kista eller dubbelkista och använd `/compost`. Fyll den med godkända grödor eller frön. En kompost förbrukar upp till 864 items och ger högst 120 000 Coins per timme. En grön etikett ovanför kistan visar status och beräknad ersättning. Ni kan registrera tre komposter. Läs [Jordbruk](/wiki/categories/jordbruk) för hela prislistan.
 
 ### Gruvdrift: bygg kolkraftverk
 
@@ -65,7 +65,7 @@ Djurhållningsbidrag, komposter och kolkraftverk har ett gemensamt tak på **1 0
 
 | System | Max per timme | 4 utbetalningar | 8 utbetalningar |
 |---|---:|---:|---:|
-| Boskap (480 djur) | 720 000 | 2 880 000 | 5 760 000 |
+| Boskap (480 matningar) | 720 000 | 2 880 000 | 5 760 000 |
 | Jordbruk (3 komposter) | 360 000 | 1 440 000 | 2 880 000 |
 | Gruvdrift (3 ugnar) | 357 696 | 1 430 784 | 2 861 568 |
 
@@ -82,11 +82,11 @@ Om timtaket nås förbrukas inga ytterligare råvaror. Fiskebonusar och ordinari
 | Klocka | Tid till nästa heltimme, eller direkt vid fiskebonus, samt kassans status |
 | Timtak | Utbetalt och kvarvarande budget för aktuell timomgång (inte för fiske) |
 | Inkomst | Senaste timmen för passiv produktion, dagens och total registrerad ersättning för yrkets system |
-| Boskap | Matade djur inför nästa utbetalning, ersättning per djur och beräknat bidrag |
+| Boskap | Godkända matningar inför nästa utbetalning, ersättning per matning och beräknat bidrag |
 | Jordbruk och gruvdrift | Registrerade anläggningar, koordinater, uppskattad ersättning och materialförbrukning |
 | Fiske | Bonusnivåerna, sannolikheterna och beloppen |
 
-Siffrorna för nästa utbetalning är uppskattningar. Råvaror, djur, onlinekrav och anläggningarnas status kan ändras innan utbetalningen genomförs. Vid heltimmen bearbetas produktionen i en kö, så en kort fördröjning kan förekomma.
+Siffrorna för nästa utbetalning är uppskattningar. Råvaror, djur, onlinekrav och anläggningarnas status kan ändras innan utbetalningen genomförs. Vid heltimmen bearbetas produktionen i en kö, så en kort fördröjning kan förekomma. Ett chattmeddelande bekräftar de passiva inkomsterna när de har bokförts i stadskassan.
 
 ## Automatisering och onlinekrav
 
