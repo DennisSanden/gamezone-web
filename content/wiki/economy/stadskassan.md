@@ -3,7 +3,7 @@ title: "Stadskassan och stadsskatt"
 description: "Så fungerar settlementets gemensamma Coins, stadsskatt, skatteöversikt, insättningar, uttag och utbetalningar."
 category: "Ekonomi"
 order: 3
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-10"
 infoboxTitle: "Stadskassan"
 infobox:
   standardSkatt: "25 %"
@@ -110,3 +110,11 @@ En låg stadsskatt låter invånarna behålla mer av sina produktionsintäkter o
 Stadsskatt tas från invånarnas produktionsintäkter och går till stadskassan.
 
 Detta är inte samma sak som [Server TAX på företagshandel](/wiki/economy/server-tax). Server TAX tas när företag säljer items till andra spelare och går till servern. Grundnivån styrs av settlementets level och kan sänkas av bland annat företagslicensen.
+
+## Direktinkomst från industri och fiskebonusar
+
+Djurhållningsbidrag, komposter, kolkraftverk och fiskebonusar betalas i sin helhet till stadskassan. Det är en separat inkomstkälla, inte stadsskatt som dras från en spelares personliga produktionsbelöning.
+
+De tre timbaserade systemen delar ett tak på **1 000 000 Coins per settlement och timme**. Fiskebonusar betalas direkt vid giltig bonusfångst och omfattas inte av timtaket. Ni behöver en aktiv stadskassa och kan följa den nya produktionen genom `/produktion`.
+
+Läs [Industriproduktion](/wiki/categories/industriproduktion) för belopp, onlinekrav och hur ni kommer igång.

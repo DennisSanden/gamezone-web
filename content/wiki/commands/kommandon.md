@@ -3,7 +3,7 @@ title: "Kommandon"
 description: "De viktigaste spelar-, settlement-, företags- och territoriekommandona."
 category: "Kommandon"
 order: 1
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-10"
 infoboxTitle: "Kommandon"
 infobox:
   huvudmeny: "/gz menu"
@@ -16,6 +16,7 @@ infobox:
 - `/settlement inventory register` registrerar settlementets inlämningskista.
 - `/event join` används för att anmäla dig till event.
 - `/gz menu` öppnar huvudmenyn.
+- `/produktion` visar settlementets industriella produktion och inkomster.
 
 ## Huvudmeny
 
@@ -369,3 +370,25 @@ Admin kan hantera särskilda lootkistor med `/nyckel lock`, `/nyckel unlock`, `/
 ```
 
 Visar din egen zonstatistik och topplistor för kills respektive deaths. Zonen har öppen PvP och all vistelse sker på egen risk. Läs [PvP-zonen](/wiki/events/pvp-zonen) och [serverreglerna](/regler#pvp).
+
+## Industriproduktion
+
+```text
+/produktion
+/compost
+/compost remove
+/compost list
+/compost info
+/compost stats
+/compost locate
+/kolkraft
+/kolkraft remove
+/kolkraft list
+/kolkraft info
+/kolkraft stats
+/kolkraft locate
+```
+
+`/produktion` öppnar produktionsmenyn för ditt settlement. Titta på en kista eller dubbelkista och använd `/compost` för att registrera en kompost, eller på en vanlig släckt ugn och använd `/kolkraft` för ett kolkraftverk. Behörig settlementledning kan även avregistrera blocket med `remove`. Underkommandona `list`, `info`, `stats` och `locate` öppnar samma produktionsöversikt.
+
+Boskapsbidrag registreras med Shift + högerklick med godkänt foder på vuxna djur. Fiskebonusar utlöses vid giltiga manuella fångster. Läs [Industriproduktion](/wiki/categories/industriproduktion) för samtliga regler.

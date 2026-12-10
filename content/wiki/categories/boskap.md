@@ -1,17 +1,19 @@
 ---
 title: "Boskap"
-description: "Djurhållning, kött, ull, läder och ägg."
+description: "Djurhållning, avel, djurgränser och djurhållningsbidrag på 1 500 Coins per matat djur."
 category: "Produktionskategorier"
 order: 3
-updatedAt: "2026-09-16"
+updatedAt: "2026-12-10"
 infoboxTitle: "Boskap"
 infobox:
   coinregel: "Endast vald kategori"
-  automation: "Ger inga Coins"
+  automation: "Manuell utfodring för bidrag"
   djurdrops: "+100% vid spelardöd"
   hastbonus: "+7,5% på hästar"
   uppvaxt: "4× snabbare"
   breeding: "Ger produktionsbelöning"
+  boskapsbidrag: "1 500 Coins per djur och timme"
+  maxBidrag: "720 000 Coins/timme"
 ---
 
 ## Vad är Boskap?
@@ -20,6 +22,8 @@ Boskap handlar om att föda upp och ta hand om djur. Exempel på resurser är be
 
 > [!IMPORTANT]
 > Resurser från djur ger bara Coins om settlementet valde Boskap när det skapades med `/settlement create <namn>`. Automatiserad insamling ger inga Coins.
+
+**Nytt:** Matade vuxna djur ger nu 1 500 Coins per timme till stadskassan. Läs [Djurhållningsbidrag](#djurhallningsbidrag) längre ned.
 
 ## Breeding och uppväxt
 
@@ -40,7 +44,7 @@ Bonusen gäller **kyckling, ko, mooshroom, gris, får och kanin**. Den applicera
 > Djuret måste dödas av spelaren själv. Djur som dör av exempelvis lava, fallskada, entity cramming eller automatiska slaktmaskiner får ingen dubbel drop. XP dubblas inte.
 
 > [!TIP]
-> Boskap är begränsat av hur många djur som får finnas i samma chunk. Den dubbla droppen gör därför varje djur mer värdefullt utan att gården behöver innehålla fler levande entiteter.
+> Boskap är begränsat av hur många djur som får finnas i hela settlementet. Den dubbla droppen gör därför varje djur mer värdefullt utan att gården behöver innehålla fler levande entiteter.
 
 
 ## Bonus på hästar
@@ -79,21 +83,23 @@ Bonusen gäller överallt och kräver inte att spelaren rider inom settlementets
 
 För att skydda serverns prestanda finns ett tak för hur många djur och vissa andra entiteter som får finnas samtidigt. **Inom ett settlement gäller gränsen för hela settlementet**, inte per chunk. I wilderness används samma gräns per chunk.
 
-| Typ | Max per chunk |
-|---|---:|
-| Chicken | 40 |
-| Cow | 40 |
-| Sheep | 40 |
-| Pig | 40 |
-| Villager | 10 |
-| Horse | 10 |
-| Donkey | 10 |
-| Mule | 10 |
-| Llama | 10 |
-| Camel | 10 |
-| Bee | 40 |
-| Rabbit | 40 |
-| Goat | 40 |
+| Typ | Grundgräns | Boskapssettlement |
+|---|---:|---:|
+| Chicken | 40 | 80 |
+| Cow / Mooshroom (delad gräns) | 40 | 80 |
+| Sheep | 40 | 80 |
+| Pig | 40 | 80 |
+| Villager | 10 | 80 |
+| Horse | 10 | 80 |
+| Donkey | 10 | 80 |
+| Mule | 10 | 80 |
+| Llama | 10 | 80 |
+| Camel | 10 | 80 |
+| Bee | 40 | 80 |
+| Rabbit | 40 | 80 |
+| Goat | 40 | 80 |
+
+Tabellen visar Engines standardinställningar för entitetsgränser. Boskapsbidraget har ett eget tak på 80 per bidragsberättigad djurgrupp, oberoende av eventuella ändringar av entitetsgränserna.
 
 > [!TIP]
 > Gränserna för breeding och äggkläckning räknas settlementbrett inom claimat territorium. RoseStackers logiska stackstorlek räknas också in.
@@ -101,3 +107,55 @@ För att skydda serverns prestanda finns ett tak för hur många djur och vissa 
 ## Getter
 
 Att döda getter kan ge produktionsbelöning för spelare i Boskap.
+
+## Djurhållningsbidrag
+
+Att ta hand om levande boskap ger nu **1 500 Coins per matat vuxet djur och timme**. Bidraget betalas direkt till settlementets stadskassa vid nästa heltimme, inte till ditt personliga konto.
+
+### Så utfodrar du
+
+1. Du behöver tillhöra ett boskapssettlement med aktiv stadskassa och vara i Survival.
+2. Håll rätt foder i huvudhanden.
+3. Använd **Shift + högerklick** på ett vuxet djur inom ditt settlements territorium. Det förbrukar foder utan att starta vanlig avel.
+4. Öppna `/produktion` för att se hur många djur som registrerats och det beräknade bidraget.
+
+Vanlig lyckad manuell utfodring vid avel kan också räknas. Shift + högerklick är det rekommenderade sättet för själva bidraget, särskilt vid stackade djur. En stack kan matas med flera foderenheter i samma interaktion, men varje bidragsberättigat djur kräver en foderenhet.
+
+### Godkända djur och foder
+
+| Djurgrupp | Godkänt foder | Max bidragsdjur/timme | Max Coins/timme |
+|---|---|---:|---:|
+| Kor och Mooshrooms tillsammans | Vete | 80 | 120 000 |
+| Får | Vete | 80 | 120 000 |
+| Getter | Vete | 80 | 120 000 |
+| Grisar | Morötter, potatis, rödbetor | 80 | 120 000 |
+| Höns | Vete-, rödbets-, melon-, pumpa- och torchflowerfrön samt pitcher pod | 80 | 120 000 |
+| Kaniner | Morötter, gyllene morötter, maskrosor | 80 | 120 000 |
+| **Totalt** | | **480** | **720 000** |
+
+Hästar, bin och övriga djur ingår inte i djurhållningsbidraget.
+
+### Räkneexempel
+
+| Matade djur per timme | Coins/timme | 4 utbetalningar | 8 utbetalningar | 24 utbetalningar |
+|---:|---:|---:|---:|---:|
+| 1 | 1 500 | 6 000 | 12 000 | 36 000 |
+| 40 | 60 000 | 240 000 | 480 000 | 1 440 000 |
+| 80 | 120 000 | 480 000 | 960 000 | 2 880 000 |
+| 240 | 360 000 | 1 440 000 | 2 880 000 | 8 640 000 |
+| 480 | 720 000 | 2 880 000 | 5 760 000 | 17 280 000 |
+
+Exemplen förutsätter att motsvarande antal djur utfodras inför varje utbetalning och att alla villkor är uppfyllda. Djuren behöver matas på nytt varje timme.
+
+### Regler för utbetalning
+
+- Djuren ska vara vuxna, vid liv och inom rätt settlement när bidraget beräknas.
+- Den som matade djuren måste vara online och fortfarande tillhöra boskapssettlementet vid utbetalningen.
+- Samma djur får inte räknas flera gånger i samma timomgång. Stackade djur räknas utifrån faktiskt registrerat foder och kvarvarande stackstorlek.
+- Inget bidrag för oladdade djur, och ingen retroaktiv ersättning efter en omstart. Utfodringsregistreringar sparas inte mellan serveromstarter.
+- Vid positiv utbetalning visas en samlad actionbar, exempelvis `Boskapsbidrag för matade djur - 120 000 coins`. Ingen särskild bidragsnotis visas vid varje utfodring.
+
+> [!TIP]
+> Djurhållningsbidraget är ett komplement till vanlig boskapsproduktion. Det ger inga extra Engine-XP eller GameZone-nycklar och använder fasta belopp utan vanliga produktionsmultiplikatorer.
+
+Läs [Industriproduktion](/wiki/categories/industriproduktion) för gemensamma regler och timtak.

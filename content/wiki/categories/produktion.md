@@ -1,13 +1,13 @@
 ---
 title: "Produktion"
-description: "Översikt över GameZones sju kategorier."
+description: "GameZones sju produktionskategorier, aktiv produktion och industriella inkomster."
 category: "Produktionskategorier"
 order: 0
-updatedAt: "2026-09-16"
+updatedAt: "2026-12-10"
 infoboxTitle: "Produktion"
 infobox:
   coinregel: "Endast vald kategori"
-  automation: "Ger inga Coins"
+  automation: "Vanlig produktion: nej. Registrerad industri: ja."
 ---
 
 ## Kategorifärger i TAB
@@ -88,3 +88,20 @@ Syftet är att göra underrepresenterade kategorier mer attraktiva och skapa st�
 
 I `/settlements` visas både antal och procent för varje produktionskategori. När ett settlement skapas eller byter kategori visas också den **aktuella produktionsbonusen** för alternativen direkt i menyn.
 
+## Industriproduktion
+
+Utöver den vanliga yrkesproduktionen finns nya sätt att bygga upp settlementets gemensamma ekonomi. **Alla industriella inkomster går direkt till stadskassan.**
+
+| Kategori | System | Utbetalning |
+|---|---|---|
+| [Boskap](/wiki/categories/boskap) | Djurhållningsbidrag | Varje heltimme |
+| [Jordbruk](/wiki/categories/jordbruk) | Komposter | Varje heltimme |
+| [Gruvdrift](/wiki/categories/gruvdrift) | Kolkraftverk | Varje heltimme |
+| [Fiske](/wiki/categories/fiske) | Bonusfångster | Direkt vid fångst |
+
+Öppna `/produktion` för att se ditt settlements produktionsöversikt. Komposter och kolkraftverk får fyllas på automatiskt, även om automatiserad insamling fortfarande inte ger vanliga produktions-Coins.
+
+> [!IMPORTANT]
+> De tre timbaserade systemen delar ett tak på **1 000 000 Coins per settlement och timme**. Det är ett separat tak från den ordinarie produktionens överproduktionsskydd. Fiskebonusar omfattas inte av timtaket.
+
+Läs hela guiden: [Industriproduktion och passiva inkomster](/wiki/categories/industriproduktion).

@@ -3,7 +3,7 @@ title: "Coins"
 description: "GameZones valuta, hur du tjänar Coins och vad de används till."
 category: "Ekonomi"
 order: 1
-updatedAt: "2026-09-21"
+updatedAt: "2026-12-10"
 infoboxTitle: "Coins"
 infobox:
   typ: "Servervaluta"
@@ -96,3 +96,9 @@ Coins dras från stadskassan när marken köps.
 När du tjänar Coins genom produktion kan en del gå till settlementets stadskassa. Läs mer på sidan [Stadskassan och stadsskatt](/wiki/economy/stadskassan).
 
 När ett företag säljer items kan servern ta en separat skatt på försäljningen. Läs mer på sidan [Server TAX](/wiki/economy/server-tax).
+
+## Industriella inkomster
+
+Boskap, jordbruk och gruvdrift kan generera timbaserade inkomster genom djurhållningsbidrag, komposter och kolkraftverk. Fiske har dessutom bonusfångster. Hela den nya ersättningen går direkt till settlementets stadskassa, inte spelarens saldo.
+
+De tre timbaserade systemen har ett gemensamt tak på 1 000 000 Coins per settlement och timme. Öppna `/produktion` för att se status och statistik. Läs [Industriproduktion](/wiki/categories/industriproduktion) för fullständiga regler.

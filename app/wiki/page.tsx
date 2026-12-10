@@ -70,6 +70,12 @@ export default function WikiPage() {
             icon: "economy" as const,
         },
         {
+            title: "Industriproduktion",
+            description: "Djurhållningsbidrag, komposter, kolkraft och fiskebonusar.",
+            href: "/wiki/categories/industriproduktion",
+            icon: "production" as const,
+        },
+        {
             title: "Rebirth",
             description: "Återföds vid level 100 eller 150 och få attributpoäng.",
             href: "/wiki/experience/rebirth",
